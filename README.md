@@ -59,3 +59,8 @@ The CME futures leg (Rithmic) is in development — see the
 ---
 
 11Charts is designed, built and maintained by a single developer.
+
+---
+
+© 2026 11Charts. All rights reserved. Trading involves substantial risk of
+loss; nothing on this page is financial advice.
