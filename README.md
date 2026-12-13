@@ -36,6 +36,3 @@ docs and release info. Found a bug or want something changed? The chat
 widget on the website reaches the team, as do
 [support@11charts.xyz](mailto:support@11charts.xyz) and
 [@11chart](https://x.com/11chart).
-
-Trading involves substantial risk of loss and is not suitable for every
-investor. Nothing here constitutes financial advice.
