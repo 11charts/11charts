@@ -4,6 +4,9 @@ An order flow terminal for crypto. Footprint charts, delta clusters, CVD,
 TPO, DOM, tick replay. Runs on Windows and Mac, streams straight from the
 exchanges, and it's free.
 
+Built for traders who read the tape: footprint scalpers, delta watchers,
+and anyone tired of renting charts by the month.
+
 ## Why we built it
 
 We're a team of software engineers and traders. We built it because we kept
@@ -56,6 +59,9 @@ Windows 10/11 (64-bit) and macOS 13+ (Apple Silicon):
 [11charts.xyz/download](https://11charts.xyz/download)
 
 The runtime is bundled. No installer wizard, nothing to set up.
+
+Current build: v1.12.60 (December 2026). Watch this repo if you want to get
+pinged when a build ships.
 
 ## Support
 
