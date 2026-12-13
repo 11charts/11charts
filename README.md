@@ -1,54 +1,40 @@
-<p align="center">
-  <a href="https://11charts.xyz">
-    <img src="https://11charts.xyz/logo.png" height="96">
-    <h3 align="center">11Charts</h3>
-  </a>
-</p>
+# 11Charts
 
-<p align="center">
-  Candlesticks, how you always wished you could see them.
-</p>
+11Charts is a desktop order flow terminal for crypto, available for Windows
+and Mac.
 
-<p align="center">
-  <a href="https://11charts.xyz"><strong>Website</strong></a> ·
-  <a href="https://11charts.xyz/download"><strong>Download</strong></a> ·
-  <a href="https://11charts.xyz/helpcenter/"><strong>Documentation</strong></a> ·
-  <a href="https://11charts.xyz/whats-new"><strong>Release notes</strong></a>
-</p>
-<br/>
+[Download 11Charts](https://11charts.xyz/download)
 
-## 11Charts
+We publish installers for Windows 10/11 (64-bit) and macOS 13+ (Apple
+Silicon). The runtime is bundled, so there's no installer wizard and no Java
+to install.
 
-A free order flow terminal for crypto, built by a team of software engineers
-and traders. Footprint charts, delta clusters, CVD, TPO and volume profiles,
-DOM, big trades, liquidations and tick replay, streamed from Bybit,
-Hyperliquid, Binance and Coinbase, with every tick recorded to a tape
-archive on your own disk. Windows 10/11 and macOS 13+ (Apple Silicon). No
-subscription, no data fee.
+[![11Charts: footprint chart, clusters, CVD and DOM](https://raw.githubusercontent.com/11charts/11charts-app/main/screens/hero.png)](https://11charts.xyz)
 
-## Download
+11Charts is free to download and the features are free too, no sign-up,
+registration, or credit card required. The terminal streams your market
+data straight from the exchange and records every tick to a tape archive on
+your own disk, so you can replay any session tick by tick, even weeks
+later.
 
-Grab the current build at
-[11charts.xyz/download](https://11charts.xyz/download):
-`11Charts-win64.zip` for Windows, `11Charts-arm64.dmg` for Mac. The runtime
-is bundled, so there's no installer and nothing to set up.
+It does footprints, delta clusters, CVD, volume profile, TPO Flow, the DOM
+ladder, big trades, liquidations and tick replay. The
+[help center](https://11charts.xyz/helpcenter/) documents all of it, one
+page per feature.
 
-## What's inside
+## Supported exchanges
 
-- [x] Footprint charts with per-level bid × ask, stacked imbalances, unfinished auctions. [Docs](https://11charts.xyz/helpcenter/article/footprint-fpbs)
-- [x] Delta clusters and delta bars. [Docs](https://11charts.xyz/helpcenter/article/delta-clusters)
-- [x] CVD, volume profile and TPO Flow. [Docs](https://11charts.xyz/helpcenter/article/cvd)
-- [x] DOM ladder, big trades, liquidations, open interest. [Docs](https://11charts.xyz/helpcenter/article/big-trades)
-- [x] Tick replay over every recorded session, on your own disk. [Docs](https://11charts.xyz/helpcenter/article/tick-replay)
-- [x] Paper and live trading with brackets and SL/TP. [Docs](https://11charts.xyz/helpcenter/article/trading-execution)
-- [x] Multi-chart workspaces, split panes and desk templates. [Docs](https://11charts.xyz/helpcenter/article/workspaces-and-panes)
+| Exchange | Markets | Data |
+| --- | --- | --- |
+| Bybit | Perpetuals, spot | Real-time public WebSocket and REST |
+| Hyperliquid | Perpetuals | Real-time public WebSocket |
+| Binance | Spot | Real-time public WebSocket and REST |
+| Coinbase | Spot | Real-time public WebSocket and REST |
 
-The [helpcenter](https://11charts.xyz/helpcenter/) has a page for every
-feature, plus [getting started](https://11charts.xyz/helpcenter/article/getting-started)
-and [keyboard shortcuts](https://11charts.xyz/helpcenter/article/keyboard-shortcuts).
-
-Questions reach us through the chat on the website,
-[support@11charts.xyz](mailto:support@11charts.xyz) or
+The terminal itself is closed source, but this GitHub is where we keep the
+docs and release info. Found a bug or want something changed? The chat
+widget on the website reaches the team, as do
+[support@11charts.xyz](mailto:support@11charts.xyz) and
 [@11chart](https://x.com/11chart).
 
 Trading involves substantial risk of loss and is not suitable for every
